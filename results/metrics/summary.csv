@@ -1,0 +1,5 @@
+method,pixel_accuracy,mean_iou,macro_f1,kappa,silhouette,time_ms
+kmeans_color,0.6673,0.3450,0.4596,0.4468,0.3753,21.7660
+kmeans_texture,0.6353,0.3296,0.4317,0.4083,0.2551,44.6749
+meanshift_color,0.5697,0.3282,0.4363,0.3392,0.3892,153.8002
+meanshift_texture,0.5815,0.3231,0.4373,0.3652,0.2633,175.8251
